@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kalki-telegram-forwarder",
+  "main": "src/index.js",
+  "compatibility_date": "2026-04-21",
+  "vars": {
+    "SOURCE_CHANNEL_ID": "-1003967721534",
+    "TARGET_CHANNEL_IDS": "-1003923372289,-1003812424739,-1003563826357",
+    "FORWARD_MODE": "copy",
+    "DISABLE_NOTIFICATION": "false",
+    "PROTECT_CONTENT": "false",
+    "FORWARD_EDITED_POSTS": "false",
+    "TELEGRAM_WEBHOOK_PATH": "/telegram/webhook",
+    "DEDUPE_TTL_SECONDS": "604800"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}
